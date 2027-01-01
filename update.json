@@ -1,0 +1,11 @@
+{
+  "version": "27.0101.01",
+  "apk": "https://aka.doubaocdn.com/s/W2d4dWDvDc",
+  "apk_mirrors": [
+    "https://raw.githubusercontent.com/apollowxb/MultiStitch/main/apk/MultiStitch-27.0101.01.apk",
+    "https://cdn.jsdelivr.net/gh/apollowxb/MultiStitch@main/apk/MultiStitch-27.0101.01.apk"
+  ],
+  "size": 2137519,
+  "notes": "· 多图无缝拼接首版：相册多选、自动对齐、羽化融合\n· 支持上下长截图与左右横向拼接，可微调",
+  "page": "https://github.com/apollowxb/MultiStitch"
+}
